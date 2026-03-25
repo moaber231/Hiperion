@@ -1,0 +1,35 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldStroke" x1="98" y1="96" x2="548" y2="548" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8DC96"/>
+      <stop offset="0.48" stop-color="#D4A74A"/>
+      <stop offset="1" stop-color="#8B6A2D"/>
+    </linearGradient>
+    <radialGradient id="goldCore" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 320) rotate(90) scale(260)">
+      <stop stop-color="#F8DC96" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#F8DC96" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="54" y="54" width="532" height="532" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="640" height="640" fill="transparent"/>
+
+  <circle cx="320" cy="320" r="230" stroke="url(#goldStroke)" stroke-width="10" opacity="0.92" filter="url(#softGlow)"/>
+  <circle cx="320" cy="320" r="176" stroke="url(#goldStroke)" stroke-width="2" opacity="0.55"/>
+  <circle cx="320" cy="320" r="132" fill="url(#goldCore)"/>
+
+  <path d="M194 320H446" stroke="url(#goldStroke)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M320 194V446" stroke="url(#goldStroke)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M233 233L407 407" stroke="url(#goldStroke)" stroke-width="5" stroke-linecap="round" opacity="0.72"/>
+  <path d="M407 233L233 407" stroke="url(#goldStroke)" stroke-width="5" stroke-linecap="round" opacity="0.72"/>
+
+  <text x="320" y="336" text-anchor="middle" fill="#F4D58B" font-size="96" font-family="Cormorant Garamond, serif" font-weight="700" letter-spacing="5">H</text>
+
+  <text x="320" y="532" text-anchor="middle" fill="#E3BF71" font-size="34" font-family="Manrope, Segoe UI, sans-serif" letter-spacing="3">HIPERION</text>
+</svg>
